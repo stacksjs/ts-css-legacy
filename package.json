@@ -97,16 +97,16 @@
     "format:fix": "bunx --bun pickier . --format --write"
   },
   "dependencies": {
-    "bunfig": "^0.15.6"
+    "bunfig": "^0.15.21"
   },
   "devDependencies": {
     "@types/bun": "latest",
     "@types/css-tree": "^2.3.11",
-    "@types/csso": "^5.0.4",
-    "better-dx": "^0.2.15",
+    "@types/csso": "^5.0.5",
+    "better-dx": "^0.2.47",
     "css-select": "^7.0.0",
     "css-tree": "^3.2.1",
-    "css-what": "^8.0.0",
+    "css-what": "^8.1.0",
     "csso": "^5.0.5",
     "mitata": "^1.0.34"
   },
